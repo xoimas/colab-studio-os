@@ -21,7 +21,7 @@ from pathlib import Path
 APP_DIR = Path(__file__).resolve().parent
 CFG_FILE = APP_DIR / "launcher_config.json"
 NB_FILE = APP_DIR / "colab_desktop_standalone.ipynb"
-DEFAULT_COLAB_URL = "https://colab.research.google.com/github/vincergames2011-hue/colab-studio-os/blob/main/colab_desktop_standalone.ipynb"
+DEFAULT_COLAB_URL = "https://colab.research.google.com/github/xoimas/colab-studio-os/blob/main/colab_desktop_standalone.ipynb"
 TUNNEL_RE = re.compile(r"https://[a-zA-Z0-9-]+\.trycloudflare\.com")
 COLAB_NB_RE = re.compile(r"https://colab\.research\.google\.com/(?:drive|github)/[^\s]+")
 

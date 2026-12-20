@@ -4,7 +4,7 @@
 
 **A lightweight, Windows 11-style AI & 3D Studio (PWA) for Google Colab GPUs** — built specifically for **low-end PCs, laptops, and phones** with **AI Image Studio**, **Wan 2.2 Video (12 GB Compressed Mode)**, **Easy Local AI (Ollama)**, **Blender GPU**, **Zero-VRAM Neural Voiceover Studio**, **Visual Model & Storage Manager**, and **1-Click MCP** for **Antigravity, Claude Desktop, and Codex CLI**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vincergames2011-hue/colab-studio-os/blob/main/colab_desktop_standalone.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/xoimas/colab-studio-os/blob/main/colab_desktop_standalone.ipynb)
 [![Get Pro ($10 Lifetime)](https://img.shields.io/badge/Upgrade%20to%20Pro-%2410%20One--Time%20Lifetime-f59e0b?style=flat&logo=lightning)](https://payhip.com/b/xJqfU)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Low-End PC Ready](https://img.shields.io/badge/Low--End%20PC-Auto%20Lite%20Mode-2563eb)
@@ -20,8 +20,8 @@
 
 | Video Guide | Duration | Watch / Download |
 | :--- | :---: | :--- |
-| **▶ Full Setup Guide** (GitHub → Colab GPU → Fullscreen → 1-Click MCP) | `1m 38s` | [Watch / Download MP4](https://github.com/vincergames2011-hue/colab-studio-os/blob/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) · [Direct Raw MP4](https://github.com/vincergames2011-hue/colab-studio-os/raw/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) |
-| **⭐ How to Upgrade to Pro ($10 One-Time Lifetime)** | `1m 26s` | [Watch / Download MP4](https://github.com/vincergames2011-hue/colab-studio-os/blob/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) · [Direct Raw MP4](https://github.com/vincergames2011-hue/colab-studio-os/raw/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) |
+| **▶ Full Setup Guide** (GitHub → Colab GPU → Fullscreen → 1-Click MCP) | `1m 38s` | [Watch / Download MP4](https://github.com/xoimas/colab-studio-os/blob/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) · [Direct Raw MP4](https://github.com/xoimas/colab-studio-os/raw/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) |
+| **⭐ How to Upgrade to Pro ($10 One-Time Lifetime)** | `1m 26s` | [Watch / Download MP4](https://github.com/xoimas/colab-studio-os/blob/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) · [Direct Raw MP4](https://github.com/xoimas/colab-studio-os/raw/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) |
 
 ## Why Colab Studio OS?
 
