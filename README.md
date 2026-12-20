@@ -16,6 +16,13 @@
 
 ![Colab Studio OS Desktop Preview](assets/desktop_preview.png)
 
+## 🎥 Video Walkthroughs (1080p HD + Voiceover)
+
+| Video Guide | Duration | Watch / Download |
+| :--- | :---: | :--- |
+| **▶ Full Setup Guide** (GitHub → Colab GPU → Fullscreen → 1-Click MCP) | `1m 38s` | [Watch / Download MP4](https://github.com/vincergames2011-hue/colab-studio-os/blob/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) · [Direct Raw MP4](https://github.com/vincergames2011-hue/colab-studio-os/raw/main/assets/Colab_Studio_OS_Full_Setup_Guide.mp4) |
+| **⭐ How to Upgrade to Pro ($10 One-Time Lifetime)** | `1m 26s` | [Watch / Download MP4](https://github.com/vincergames2011-hue/colab-studio-os/blob/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) · [Direct Raw MP4](https://github.com/vincergames2011-hue/colab-studio-os/raw/main/assets/Colab_Studio_OS_How_To_Upgrade_To_Pro.mp4) |
+
 ## Why Colab Studio OS?
 
 Google Colab gives you cloud GPUs (T4, L4, A100), but using it normally requires coding, messy terminals, and crashing Gradio tabs. **Colab Studio OS** turns your Colab GPU into a clean, familiar Windows 11 desktop that boots in **~4 seconds**, includes a **1-Click Fullscreen New-Tab launcher**, and runs smoothly even on weak laptops or phones.
