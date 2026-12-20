@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+launcher_config.json
+.DS_Store
+Thumbs.db
