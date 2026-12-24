@@ -15,15 +15,19 @@ import urllib.request
 
 BASE_URL = os.environ.get("COLAB_DESKTOP_URL", "http://127.0.0.1:8000").rstrip("/")
 MCP_CLIENT = os.environ.get("COLAB_MCP_CLIENT", "generic").strip() or "generic"
+ACCESS_TOKEN = os.environ.get("COLAB_ACCESS_TOKEN", "").strip()
 MCP_ENDPOINT = f"{BASE_URL}/mcp"
 
 
 def forward_to_colab(payload: dict) -> dict:
     data = json.dumps(payload).encode("utf-8")
+    hdrs = {"Content-Type": "application/json", "X-MCP-Client": MCP_CLIENT, "User-Agent": "ColabStudioOS/2.2"}
+    if ACCESS_TOKEN:
+        hdrs["Authorization"] = f"Bearer {ACCESS_TOKEN}"
     req = urllib.request.Request(
         MCP_ENDPOINT,
         data=data,
-        headers={"Content-Type": "application/json", "X-MCP-Client": MCP_CLIENT, "User-Agent": "ColabStudioOS/2.0"},
+        headers=hdrs,
         method="POST",
     )
     try:
